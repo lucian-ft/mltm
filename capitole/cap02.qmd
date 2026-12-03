@@ -102,13 +102,14 @@ Flota proprie: 650 + 4,5 · 300 = 2.000 lei. Transportatorul terț: 7,1 · 300 =
 
 | Foaia | Ce conține |
 | --- | --- |
+| 0_Citiți-mă | Cum se folosește registrul |
 | 1_Cost cursa | Costul unei curse: parametrii și formula cu referințe absolute |
 | 2_Estimare din date | Estimarea costului din opt curse cu SLOPE, INTERCEPT și RSQ |
 | 2b_Date de verificat | Evidența de verificat din Exercițiul 4 |
 | 4_Profit | Tariful care maximizează profitul pe grupajul Cluj–Brașov |
 | 5_Capacitate | Momentul în care volumul depășește capacitatea flotei, cu Căutare rezultat (*Goal Seek*) |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

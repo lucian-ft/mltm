@@ -101,7 +101,7 @@ Capitolul 8 continuă de aici: corelația spune cât de strânsă este legătura
 | 8_Lanturi, 8b_Saptamani | Covarianța și corelația pentru cele trei lanțuri de magazine |
 | Ex_Exercitii | Date pentru exerciții |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

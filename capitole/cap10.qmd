@@ -95,7 +95,7 @@ b) Calculul 30 · 40 = 1.200 de lei este greșit, pentru că 30 de ore depășes
 | 6_Formulare_generala | Modelul general cu patru tipuri de curse |
 | Ex_Atelier, Ex_Paleti | Datele și soluțiile Exercițiilor 1 și 2, în rândul gri de la final; Exercițiile 3 și 4 se rezolvă pe copii ale foilor 1_Plan_flota și 5_Transport |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

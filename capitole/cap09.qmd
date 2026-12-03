@@ -95,7 +95,7 @@ Capitolul 10 continuă de aici. Deciziile reale ale dispecerului sunt legate în
 | 5_Doua_segmente | Profitul cu două vârfuri și punctele de pornire ale Solver-ului |
 | Ex_Exercitii | Date pentru exerciții, cu soluțiile sub fiecare exercițiu |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

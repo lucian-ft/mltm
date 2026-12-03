@@ -103,7 +103,7 @@ P(X = 0) = e<sup>–0,29</sup> ≈ 0,75. Cam trei zile din patru nu au niciun re
 | 8_Uniforma | Distribuția uniformă discretă pentru magazinul nou |
 | Ex_Comenzi_urgente | Date pentru exerciții |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

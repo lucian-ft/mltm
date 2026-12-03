@@ -6,7 +6,9 @@ title: "Resurse"
 
 Toate registrele folosesc setări românești: argumentele funcțiilor se separă cu „;”, zecimalele cu „,”. Datele de intrare stau în celule galbene, cu text albastru.
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrele se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo (DOI [10.5281/zenodo.24636592](https://doi.org/10.5281/zenodo.24636592)). Pachetul conține cele 18 registre și fișierul CITESTE.txt, care descrie conținutul și modul de folosire.
+
+Pentru citare: L. V. Fechete-Tutunaru, „Metode analitice în managementul lanțului de aprovizionare – Pachetul Excel”. Zenodo, 2026. doi: 10.5281/zenodo.24636592.
 
 | Capitol | Registru |
 | --- | --- |

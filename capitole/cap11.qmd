@@ -95,7 +95,7 @@ b) *x* = 350 cu *y* = 0 este posibil doar dacă lipsește restricția *x* ≤ 90
 | 6_Comparatie | Costul fiecărei reguli în cele patru modele |
 | Ex_Investitii, Ex_Incarcare, Ex_Depanare | Datele Exercițiilor 1, 2 și 4, cu soluțiile în rândul gri de la final; Exercițiul 3 se rezolvă pe o copie a foii 4_Model3_volum_minim |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

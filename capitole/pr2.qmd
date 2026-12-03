@@ -80,4 +80,4 @@ Cartea dă la începutul setului un tabel cu formulele de lucru ale Părții II 
 
 Exercițiile C14 și C15 nu pot fi rezolvate fără registru, pentru că datele lor nu sunt tipărite în carte. Pentru regresia din C13–C15 puteți folosi instrumentul Regresie din Analiză date (*Data Analysis → Regression*), care cere programul de completare Pachet instrumente analiză (*Analysis ToolPak*) din Excel pentru desktop, sau funcția LINEST; foile de soluție reproduc ieșirea ToolPak cu LINEST, deci cifrele trebuie să fie aceleași.
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.

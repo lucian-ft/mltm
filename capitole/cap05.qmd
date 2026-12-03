@@ -108,7 +108,7 @@ Capitolul 6 continuă de aici: parametrii acestor distribuții se estimează din
 | 6_Capacitate | Capacitatea săptămânală și nivelul de serviciu |
 | 7_Triunghiulara | Ruta nouă spre Constanța |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

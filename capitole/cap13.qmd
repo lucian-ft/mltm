@@ -94,7 +94,7 @@ Economia este s<sub>ij</sub> = d<sub>0i</sub> + d<sub>0j</sub> – d<sub>ij</sub
 | 5_Clarke_Wright | Matricea economiilor și unirea traseelor |
 | 6_MILP_tururi | Alegerea exactă a traseelor din 167 de trasee candidate (plus opțiunea de grupaj 3PL pentru Turda, din Exercițiul 5) |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

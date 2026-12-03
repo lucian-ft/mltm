@@ -96,7 +96,7 @@ Testul pereche lucrează pe diferențe. Eroarea standard este 18 / √30 ≈ 3,2
 | Ex_Livrari_Cluj | Date pentru exerciții |
 | Sol_Ex3 | Soluția Exercițiului 3 |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

@@ -70,4 +70,4 @@ Cartea dă la începutul setului un tabel cu formulele de lucru ale Părții I (
 
 Fiecare soluție din Anexa B are și comanda de verificare în Wolfram Alpha; Anexa A a cărții arată cum se folosește.
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.

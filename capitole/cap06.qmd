@@ -98,7 +98,7 @@ Capitolul 7 pornește de aici: un interval spune unde se află, probabil, o medi
 | 7_Marime_esantion | Câte curse trebuie monitorizate |
 | Ex_Exercitii | Date pentru exerciții |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

@@ -93,7 +93,7 @@ Estimările de aici folosesc valori medii. În realitate, numărul comenzilor va
 | 4_Cost_Cluj | Costul zilnic și costul pe comandă al distribuției urbane |
 | 5_Sensibilitate | Costul pe comandă în mai multe scenarii |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

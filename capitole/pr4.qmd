@@ -72,4 +72,4 @@ Cartea dă la începutul setului un tabel cu formulele de lucru ale Părții IV 
 
 Exercițiile E1, E6, E7 și E9 nu pot fi rezolvate fără registru. Numerele aleatoare din E6, E7 și E9 sunt fixate ca valori, ca rezultatele să poată fi comparate cu soluțiile. Registrul nu folosește Solver și nici tabel de date (*Data Table*): rulările sunt construite direct în foi.
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.

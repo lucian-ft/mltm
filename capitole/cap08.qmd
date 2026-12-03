@@ -103,7 +103,7 @@ Cu regresia se încheie partea de statistică a cărții (Capitolele 4–8); urm
 | 8_Validare | Antrenare și testare: MAPE și RMSE (rădăcina erorii pătratice medii) |
 | Ex_Exercitii | Date pentru exerciții |
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 

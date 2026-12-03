@@ -79,4 +79,4 @@ Exercițiile se rezolvă cu programul de completare Solver din Excel pentru desk
 - la modelele cu variabile întregi sau binare (D6c, D8, D9, D12), Integer Optimality se pune la 0% (Opțiuni, *Options*), altfel Solver se poate opri la un plan care nu este optim;
 - la modelele neliniare (D1–D3), GRG Nonlinear se pornește de la valori pozitive, rezonabile, nu de la zero.
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.

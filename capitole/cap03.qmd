@@ -105,7 +105,7 @@ Decizia corectă depinde de context, așa că în carte fiecare rând din jurnal
 
 Păstrați registrul: setul curat se folosește din nou în [Capitolul 4](cap04.qmd). Histograma abaterilor din Pasul 5 are o formă regulată: cele mai multe abateri sunt mici, puține sunt mari. Cum descriem o astfel de formă cu probabilități aflăm în Capitolul 4.
 
-*Registrul va putea fi descărcat din Pachetul Excel al cărții, publicat pe Zenodo.*
+Registrul se descarcă din [Pachetul Excel al cărții](https://doi.org/10.5281/zenodo.24636592), publicat pe Zenodo.
 
 ## Prezentare
 
