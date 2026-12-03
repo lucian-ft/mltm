@@ -5,13 +5,13 @@ project:
 lang: ro
 
 website:
-  title: "Metode analitice în SCM"
+  title: "Metode analitice în managementul lanțului de aprovizionare"
   site-url: "https://lucianfechete.eu/mltm/"
-  description: "Site-ul companion al cărții: capitole, registre Excel, prezentări și teme."
+  description: "Site-ul companion al cărții „Metode analitice în managementul lanțului de aprovizionare. De la date la decizii în transportul de marfă”: capitole, registre Excel, prezentări și teme."
   search: true
   page-navigation: true
   navbar:
-    title: "Metode analitice în SCM"
+    title: "Metode analitice în managementul lanțului de aprovizionare"
     left:
       - href: index.qmd
         text: Acasă
@@ -75,6 +75,7 @@ language: _language-ro.yml
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
     toc-title: "Pe această pagină"
     link-external-newwindow: true

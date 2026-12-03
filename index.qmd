@@ -1,11 +1,11 @@
 ---
 title: "Metode analitice în managementul lanțului de aprovizionare"
-subtitle: "Site-ul companion al cărții"
+subtitle: "De la date la decizii în transportul de marfă"
 page-layout: full
 toc: false
 ---
 
-O carte despre cum iei decizii în transportul de marfă cu modele, date și Excel: de la funcții și statistică la optimizare, rutarea vehiculelor și simulare. Exemplele urmăresc, de la un capitol la altul, o firmă de transport de marfă din Cluj.
+Acesta este site-ul companion al cărții. Cartea arată cum se iau decizii în transportul de marfă cu modele, date și Excel: de la funcții și statistică la optimizare, rutarea vehiculelor și simulare. Exemplele urmăresc, de la un capitol la altul, Cargo Someș, un operator logistic fictiv din zona Cluj-Napoca.
 
 Aici găsiți capitolele, registrele Excel ale cărții și, în curând, prezentări și teme de laborator și seminar.
 

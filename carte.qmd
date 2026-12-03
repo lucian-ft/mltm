@@ -2,7 +2,7 @@
 title: "Cartea"
 ---
 
-**Metode analitice în managementul lanțului de aprovizionare**, Lucian V. Fechete-Tutunaru. Editura: *de confirmat*. ISBN: *de completat*.
+**Metode analitice în managementul lanțului de aprovizionare. De la date la decizii în transportul de marfă**, Lucian V. Fechete-Tutunaru. Editura: *de confirmat*. ISBN: *de completat*.
 
 *PDF-ul integral va fi disponibil pe Zenodo, după acordul editurii.*
 
